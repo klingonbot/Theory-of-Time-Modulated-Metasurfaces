@@ -121,6 +121,9 @@ i.e. $|C_0| \le |C_1|$, which in terms of the symmetry parameters is $|1+\kappa 
 
 ## 3. Radar Countermeasure
 
+<img width="1339" height="743" alt="tmms_radar" src="https://github.com/user-attachments/assets/51d02289-1bd7-43a0-a496-ec2586982058" />
+
+
 ### 3.1 How a radar measures velocity
 
 A radar transmits $f_i$ and measures the frequency of the returned echo. A target moving at radial velocity $v$ (positive = approaching) shifts the echo by the Doppler frequency
@@ -185,11 +188,15 @@ The larger the CSR, the more reliably the radar is deceived. A time-domain view 
 
 The same surface can also carry data. Instead of switching its reflection in a regular, repeating pattern (as in the radar case), it is switched according to a **pseudo-random code** combined with the data. The reflected wave then carries the message, but to anyone without the code it looks like random noise.
 
-### 4.1 The idea in one sentence
+### 4.1 The idea 
+
+
+<img width="1345" height="747" alt="tmms_secure_communcniton " src="https://github.com/user-attachments/assets/930e5fe3-9d8f-417a-bf1d-91eb6d3120d2" />
+
 
 A transmitter sends a plain carrier toward the surface. The surface does not generate any signal of its own. It reflects the carrier and changes how strongly (or with what phase) it reflects it, following the data and the secret code. The receiver recovers the data from the reflected wave using the same code.
 
-### 4.2 How it works, step by step
+### 4.2 How it works
 
 1. **A carrier is sent to the surface.** A transmitter illuminates the metasurface with an unmodulated carrier.
 2. **The data is prepared.** The message is a stream of bits (0s and 1s).
