@@ -266,10 +266,3 @@ Used in the radar countermeasure sections.
 | $c,\ \lambda$ | Speed of light, wavelength |
 
 ---
-
-## 7. References
-
-1. M. Saikia, K. V. Srivastava, and S. A. Ramakrishna, "Frequency-shifted reflection of electromagnetic waves using a time-modulated active tunable frequency selective surface," *IEEE Transactions on Antennas and Propagation*, vol. 68, no. 4, pp. 2937-2944, Apr. 2020.
-2. N. Yu *et al.*, "Light propagation with phase discontinuities: generalized laws of reflection and refraction," *Science*, vol. 334, pp. 333-337, 2011.
-3. Q. Wu and R. Zhang, "Towards smart and reconfigurable environment: intelligent reflecting surface aided wireless network," *IEEE Communications Magazine*, vol. 58, no. 1, pp. 106-112, Jan. 2020.
-4. R. L. Peterson, R. E. Ziemer, and D. E. Borth, *Introduction to Spread Spectrum Communications*, Prentice Hall, 1995. (Background on spread-spectrum links)
